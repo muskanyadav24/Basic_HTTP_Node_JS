@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYM</title>
+    <!-- font-family: "Marcellus SC", serif; -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus+SC&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0px;
+        }
+
+        body {
+            font-family: "Marcellus SC", serif;
+            background-color: black;
+        }
+
+        .container {
+            width: 1320px;
+            margin: 0px auto;
+            padding: 0px 16px;
+        }
+
+        .row {
+            display: flex;
+            margin: 0px -16px;
+            flex-wrap: wrap;
+        }
+
+        .pos-rlv {
+            position: relative;
+        }
+
+        .pos-abs {
+            position: absolute;
+        }
+
+        .d-flex {
+            display: flex;
+        }
+
+        .justify-content {
+            justify-content: center;
+        }
+
+        .align-items-center {
+            align-items: center;
+        }
+
+        ul,
+        li {
+            list-style: none;
+            padding: 0px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .font-s {
+            font-size: 70px;
+        }
+
+        .font-s-50 {
+            font-size: 50px;
+        }
+
+        .mb-20 {
+            margin-bottom: 20px;
+        }
+
+        .py-90 {
+            padding: 90px 0px;
+        }
+
+        .p-0 {
+            padding: 0px;
+        }
+
+        .color-red {
+            color: rgb(147, 3, 3);
+        }
+
+        .color-wh {
+            color: white;
+        }
+
+        .color-g-t {
+            color: #9CFE08;
+        }
+
+        .color-g {
+            background-color: #9CFE08;
+        }
+
+        .color-bl {
+            color: black;
+        }
+
+        .box1 {
+            width: 8.33%;
+        }
+
+        .box2 {
+            width: 16.66%;
+        }
+
+        .box3 {
+            width: 25%;
+        }
+
+        .box4 {
+            width: 33.33%;
+        }
+
+        .box5 {
+            width: 41.66%;
+        }
+
+        .box6 {
+            width: 50%;
+        }
+
+        .box7 {
+            width: 58.33%;
+        }
+
+        .box8 {
+            width: 66.66%;
+        }
+
+        .box9 {
+            width: 75%;
+        }
+
+        .box10 {
+            width: 83.33%;
+        }
+
+        .box11 {
+            width: 91.66%;
+        }
+
+        .box12 {
+            width: 100%;
+        }
+
+        /* header strat */
+        header {
+            width: 100%;
+            padding: 8px 0px;
+        }
+
+        .list a {
+            padding: 8px;
+        }
+
+        .button {
+            padding: 10px 20px;
+            border-radius: 20px 0px 0px 0px;
+        }
+
+        /* header end */
+        /* banner start */
+        .banner {
+            width: 100%;
+            height: 750px;
+            overflow: hidden;
+            object-fit: cover;
+        }
+
+        .button-bg {
+            padding: 15px 30px;
+            border-radius: 20px 0px 0px 0px;
+        }
+
+        .but,
+        .join {
+            padding: 15px 30px;
+            background-color: #325100;
+        }
+
+        .join {
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 16px;
+        }
+
+        /* banner end */
+        /* section-1 strat */
+        .transform {
+            width: 100%;
+            aspect-ratio: 4/1;
+        }
+
+        /* section-1 end */
+        /* section-2 strat */
+        .muku {
+            width: 100%;
+            aspect-ratio: 1/1;
+        }
+
+        /* section-2 end */
+    </style>
+
+</head>
+
+<body>
+    <!-- header strat -->
+    <header class="pos-abs" style="padding: 16px;">
+        <div class="container">
+            <div class="row">
+                <div class="box12 d-flex align-items-center">
+                    <div class="box2">
+                        <a href="#">
+                            <h2 class="color-wh">GYM</h2>
+                        </a>
+                    </div>
+                    <nav class="box7">
+                        <ul class="d-flex" style="justify-content: end;">
+                            <li class="list">
+                                <a href="#" class="color-wh">HOME</a>
+                            </li>
+                            <li class="list">
+                                <a href="#" class="color-wh">OUR COURSES</a>
+                            </li>
+                            <li class="list">
+                                <a href="#" class="color-wh">GALLERY</a>
+                            </li>
+                            <li class="list">
+                                <a href="#" class="color-wh">CONTACT</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <div class="cta box3 p-0 d-flex" style="justify-content: end;">
+                        <div class="button color-g d-flex justify-content">
+                            JOIN NOW
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header end -->
+    <main>
+        <!-- banner strat -->
+        <section class="banner d-flex align-items-center">
+            <div class="container">
+                <div class="row">
+                    <div class="box12 d-flex mb-20">
+                        <h1 class="font-s color-wh">Unleash Your <br> Inner Athlete </h1>
+                    </div>
+                    <div class="box12 mb-20">
+                        <p class="color-wh">We are dedicated to helping you transform your <br> body snd maind throung
+                            the power of fitenss.</p>
+                    </div>
+                    <div class="box12 p-0 d-flex">
+                        <div class="box3 d-flex p-0">
+                            <div class="button-bg color-g d-flex justify-content align-items-center">
+                                <a href="#" class="color-bl">
+                                    JOIN NOW
+                                </a>
+                            </div>
+                            <div class="but d-flex justify-content align-items-center">
+                                <a href="#" class="color-g-t">
+                                    49/Month
+                                </a>
+                            </div>
+                        </div>
+                        <div class="box2 join d-flex justify-content">
+                            <a href="#" class="color-wh">
+                                JOIN FREE TRIAL
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        <!-- banner end -->
+    </main>
+</body>
+</html>
